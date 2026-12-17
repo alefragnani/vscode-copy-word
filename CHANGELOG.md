@@ -1,3 +1,14 @@
+## [3.14.0] - 2026-12-17
+### Added
+- Support extensions in Agents window (issue [#126](https://github.com/alefragnani/vscode-copy-word/issues/126))
+
+### Internal
+- Security Alert: terser (dependabot [PR #128](https://github.com/alefragnani/vscode-copy-word/pull/128))
+- Security Alert: cross-spawn (dependabot [PR #125](https://github.com/alefragnani/vscode-copy-word/pull/125))
+- Security Alert: serialize-javascript (dependabot [PR #122](https://github.com/alefragnani/vscode-copy-word/pull/122), [PR #124](https://github.com/alefragnani/vscode-copy-word/pull/124))
+- Security Alert: fast-uri (dependabot [PR #123](https://github.com/alefragnani/vscode-copy-word/pull/123))
+- Security Alert: brace-expansion (dependabot [PR #121](https://github.com/alefragnani/vscode-copy-word/pull/121))
+
 ## [3.13.2] - 2026-10-05
 ### Internal
 - Bump repository Node metadata to Node 22 (issue [#115](https://github.com/alefragnani/vscode-copy-word/issues/115))
