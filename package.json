@@ -118,7 +118,7 @@
         "@vscode/vsce": "4.1.1",
         "eslint": "^8.1.0",
         "eslint-config-vscode-ext": "^1.1.0",
-        "glob": "^7.1.7",
+        "glob": "^14.0.6",
         "mocha": "^12.0.2",
         "ovsx": "1.5.0",
         "sinon": "14.0.0",
