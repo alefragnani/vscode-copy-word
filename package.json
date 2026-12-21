@@ -106,7 +106,6 @@
         "vscode-ext-selection": "1.1.0"
     },
     "devDependencies": {
-        "@types/glob": "^8.1.0",
         "@types/mocha": "^10.0.0",
         "@types/node": "^22.18.10",
         "@types/semver": "^7.3.9",
@@ -118,7 +117,7 @@
         "@vscode/vsce": "4.1.1",
         "eslint": "^8.1.0",
         "eslint-config-vscode-ext": "^1.1.0",
-        "glob": "^7.1.7",
+        "glob": "^14.0.6",
         "mocha": "^12.0.2",
         "ovsx": "1.5.0",
         "sinon": "14.0.0",
