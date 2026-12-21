@@ -106,7 +106,6 @@
         "vscode-ext-selection": "1.1.0"
     },
     "devDependencies": {
-        "@types/glob": "^8.1.0",
         "@types/mocha": "^10.0.0",
         "@types/node": "^22.18.10",
         "@types/semver": "^7.3.9",
